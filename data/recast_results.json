@@ -1,0 +1,385 @@
+{
+  "verified_current_experimental_inputs": {
+    "ATLAS_2608_07332": {
+      "mu_inclusive": {
+        "central": 0.99,
+        "err_lo": 0.051,
+        "err_hi": 0.053
+      },
+      "Table8_Scenario2_kappaV_le1": {
+        "central": 1.0,
+        "err_lo": 0.05,
+        "err_hi": 0.0,
+        "B_inv_95_obs": 0.12,
+        "B_inv_95_exp": 0.076,
+        "B_u_95_obs": 0.18,
+        "B_u_95_exp": 0.2
+      },
+      "Table8_Scenario3_offshell": {
+        "B_inv_95_obs": 0.12,
+        "B_u_95_obs": 0.32
+      },
+      "Table10_kappa_lambda_95_others_fixed": [
+        -1.5,
+        6.5
+      ],
+      "Table10_kappa_lambda_95_generic": [
+        -2.1,
+        5.9
+      ],
+      "Gamma_H_MeV": {
+        "central": 3.6,
+        "err_lo": 1.6,
+        "err_hi": 2.1
+      }
+    },
+    "CMS_2207_00043_Nature2022": {
+      "mu_inclusive": {
+        "central": 1.002,
+        "err_lo": 0.057,
+        "err_hi": 0.057
+      },
+      "B_inv_95_obs": 0.16,
+      "B_undet_95_obs": 0.16,
+      "Gamma_H_MeV": {
+        "central": 3.2,
+        "err_lo": 1.7,
+        "err_hi": 2.4
+      }
+    },
+    "ATLAS_CMS_HH_2602_23991_PRL": {
+      "kappa_lambda_95_obs": [
+        -0.71,
+        6.1
+      ],
+      "kappa_lambda_95_exp": [
+        -1.3,
+        6.7
+      ],
+      "kappa_2V_95_obs": [
+        0.73,
+        1.3
+      ],
+      "kappa_2V_95_exp": [
+        0.66,
+        1.4
+      ]
+    },
+    "ATLAS_Hinv_2301_10731": {
+      "B_inv_95_obs": 0.107,
+      "B_inv_95_exp": 0.077
+    },
+    "CMS_Hinv_2201_11585": {
+      "B_inv_95_obs": 0.18,
+      "B_inv_95_exp": 0.1
+    },
+    "Moriond2026_2606_05897_settled1": {
+      "m_H_CMS_Run2_gg_GeV": {
+        "central": 125.14,
+        "syst": 0.11,
+        "stat": 0.1
+      },
+      "m_H_CMS_Run12_gg_GeV": {
+        "central": 125.07,
+        "err": 0.13
+      },
+      "Gamma_H_CMS_WW_MeV": {
+        "central": 3.9,
+        "err_lo": 2.2,
+        "err_hi": 2.7
+      },
+      "Gamma_H_CMS_gg_95_MeV": 92.0
+    },
+    "PDG2026_Table10_8_oblique": {
+      "U0_fit": {
+        "S": 0.008,
+        "sS": 0.071,
+        "T": 0.021,
+        "sT": 0.055,
+        "rho_ST": 0.92
+      },
+      "freeU_fit": {
+        "S": 0.018,
+        "sS": 0.095,
+        "T": 0.04,
+        "sT": 0.12,
+        "U": -0.013,
+        "sU": 0.086,
+        "corr": [
+          [
+            1.0,
+            0.91,
+            -0.66
+          ],
+          [
+            0.91,
+            1.0,
+            -0.88
+          ],
+          [
+            -0.66,
+            -0.88,
+            1.0
+          ]
+        ]
+      }
+    }
+  },
+  "projected_future_collider_sensitivities_2609_18607": {
+    "HL-LHC_Table10": {
+      "kappa_W_68_gt": 0.985,
+      "kappa_Z_68_gt": 0.987,
+      "BR_inv_95_pct_le": 1.9
+    },
+    "LHeC_Table10": {
+      "kappa_W_68_gt": 0.996,
+      "kappa_Z_68_gt": 0.993,
+      "BR_inv_95_pct_le": 1.1
+    },
+    "FCC-hh_Table10": {
+      "kappa_W_68_gt": 0.993,
+      "kappa_Z_68_gt": 0.994,
+      "BR_inv_95_pct_le": 0.026
+    },
+    "LCF1000+MuC10_Table12": {
+      "kappa_W_68_pct": 0.14,
+      "kappa_Z_68_pct": 0.13,
+      "BR_inv_95_pct_le": 0.095
+    },
+    "LEP3+FCC-hh_Table12": {
+      "kappa_W_68_pct": 0.89,
+      "kappa_Z_68_pct": 0.26,
+      "BR_inv_95_pct_le": 0.026
+    },
+    "LEP3+MuC10_Table12": {
+      "kappa_W_68_pct": 0.19,
+      "kappa_Z_68_pct": 0.16,
+      "BR_inv_95_pct_le": 0.11
+    },
+    "BR_unt_status": "explicitly assumed experimentally unconstrained in arXiv:2609.18607v1 Sec. 3.4"
+  },
+  "real_singlet_mixing_recast": {
+    "ATLAS_2608_07332_mu": {
+      "sin2_95_onesided_dchi2_2p71": 0.09389,
+      "sin_95_onesided": 0.30641,
+      "sin2_95_twosided_dchi2_3p84": 0.10996,
+      "sin_95_twosided": 0.3316
+    },
+    "CMS_2207_00043_mu": {
+      "sin2_95_onesided_dchi2_2p71": 0.09178,
+      "sin_95_onesided": 0.30295,
+      "sin2_95_twosided_dchi2_3p84": 0.10974,
+      "sin_95_twosided": 0.33126
+    },
+    "naive_uncorr_ATLAS_CMS_mu": {
+      "mu_comb": 0.99545,
+      "sigma_comb": 0.03842,
+      "caveat": "Approximate inverse-variance combination ignoring correlated theory uncertainties between ATLAS & CMS.",
+      "sin2_95_onesided_dchi2_2p71": 0.06774,
+      "sin_95_onesided": 0.26026,
+      "sin2_95_twosided_dchi2_3p84": 0.07984,
+      "sin_95_twosided": 0.28256
+    },
+    "ATLAS_Scenario2_kappaV_le1_1sigma_note": {
+      "kappa_V_68_lower": 0.95,
+      "sin_theta_68_upper": 0.31225,
+      "sin2_theta_68_upper": 0.0975
+    }
+  },
+  "combined_EW_oblique_exclusion_pdg2026": [
+    {
+      "m_H_GeV": 130,
+      "sin_max_EW_U0_dchi2_3p84": 1.0,
+      "sin_max_EW_U0_dchi2_5p99": 1.0,
+      "sin_max_EW_freeU_dchi2_3p84": 1.0,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 150,
+      "sin_max_EW_U0_dchi2_3p84": 1.0,
+      "sin_max_EW_U0_dchi2_5p99": 1.0,
+      "sin_max_EW_freeU_dchi2_3p84": 1.0,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 200,
+      "sin_max_EW_U0_dchi2_3p84": 0.66626,
+      "sin_max_EW_U0_dchi2_5p99": 0.76955,
+      "sin_max_EW_freeU_dchi2_3p84": 0.6483,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 250,
+      "sin_max_EW_U0_dchi2_3p84": 0.54156,
+      "sin_max_EW_U0_dchi2_5p99": 0.62558,
+      "sin_max_EW_freeU_dchi2_3p84": 0.52746,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 300,
+      "sin_max_EW_U0_dchi2_3p84": 0.47713,
+      "sin_max_EW_U0_dchi2_5p99": 0.55119,
+      "sin_max_EW_freeU_dchi2_3p84": 0.46507,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 400,
+      "sin_max_EW_U0_dchi2_3p84": 0.40804,
+      "sin_max_EW_U0_dchi2_5p99": 0.47143,
+      "sin_max_EW_freeU_dchi2_3p84": 0.3982,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 500,
+      "sin_max_EW_U0_dchi2_3p84": 0.37005,
+      "sin_max_EW_U0_dchi2_5p99": 0.42756,
+      "sin_max_EW_freeU_dchi2_3p84": 0.36142,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 600,
+      "sin_max_EW_U0_dchi2_3p84": 0.34531,
+      "sin_max_EW_U0_dchi2_5p99": 0.39899,
+      "sin_max_EW_freeU_dchi2_3p84": 0.33747,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 700,
+      "sin_max_EW_U0_dchi2_3p84": 0.3276,
+      "sin_max_EW_U0_dchi2_5p99": 0.37854,
+      "sin_max_EW_freeU_dchi2_3p84": 0.32031,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 800,
+      "sin_max_EW_U0_dchi2_3p84": 0.31414,
+      "sin_max_EW_U0_dchi2_5p99": 0.36299,
+      "sin_max_EW_freeU_dchi2_3p84": 0.30726,
+      "dominant_vs_ATLAS_95_onesided": "ATLAS_Higgs_mu"
+    },
+    {
+      "m_H_GeV": 1000,
+      "sin_max_EW_U0_dchi2_3p84": 0.29472,
+      "sin_max_EW_U0_dchi2_5p99": 0.34057,
+      "sin_max_EW_freeU_dchi2_3p84": 0.28843,
+      "dominant_vs_ATLAS_95_onesided": "EW_oblique_U0"
+    },
+    {
+      "m_H_GeV": 1500,
+      "sin_max_EW_U0_dchi2_3p84": 0.26672,
+      "sin_max_EW_U0_dchi2_5p99": 0.30823,
+      "sin_max_EW_freeU_dchi2_3p84": 0.26124,
+      "dominant_vs_ATLAS_95_onesided": "EW_oblique_U0"
+    },
+    {
+      "m_H_GeV": 2000,
+      "sin_max_EW_U0_dchi2_3p84": 0.25093,
+      "sin_max_EW_U0_dchi2_5p99": 0.28999,
+      "sin_max_EW_freeU_dchi2_3p84": 0.24589,
+      "dominant_vs_ATLAS_95_onesided": "EW_oblique_U0"
+    },
+    {
+      "m_H_GeV": 3000,
+      "sin_max_EW_U0_dchi2_3p84": 0.23268,
+      "sin_max_EW_U0_dchi2_5p99": 0.2689,
+      "sin_max_EW_freeU_dchi2_3p84": 0.22812,
+      "dominant_vs_ATLAS_95_onesided": "EW_oblique_U0"
+    }
+  ],
+  "unbroken_Z2_invisible_portal_recast": [
+    {
+      "m_S_GeV": 1.0,
+      "phase_space_beta": 0.999872,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.010096,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.01077,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.012729,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.004059,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.00047
+    },
+    {
+      "m_S_GeV": 10.0,
+      "phase_space_beta": 0.987138,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.010161,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.010839,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.012811,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.004085,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000473
+    },
+    {
+      "m_S_GeV": 20.0,
+      "phase_space_beta": 0.947504,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.010371,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.011064,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.013076,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.00417,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000483
+    },
+    {
+      "m_S_GeV": 30.0,
+      "phase_space_beta": 0.877478,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.010777,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.011497,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.013588,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.004333,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000502
+    },
+    {
+      "m_S_GeV": 40.0,
+      "phase_space_beta": 0.768801,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.011513,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.012283,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.014516,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.004629,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000536
+    },
+    {
+      "m_S_GeV": 50.0,
+      "phase_space_beta": 0.600852,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.013024,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.013894,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.01642,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.005236,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000607
+    },
+    {
+      "m_S_GeV": 55.0,
+      "phase_space_beta": 0.476275,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.014628,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.015605,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.018443,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.005881,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000681
+    },
+    {
+      "m_S_GeV": 60.0,
+      "phase_space_beta": 0.282618,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.01899,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.020258,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.023942,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.007635,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.000885
+    },
+    {
+      "m_S_GeV": 62.0,
+      "phase_space_beta": 0.13232,
+      "abs_lamHS_max_N1_ATLAS_2301_10731_0p107": 0.027752,
+      "abs_lamHS_max_N1_ATLAS_2608_07332_0p12": 0.029606,
+      "abs_lamHS_max_N1_CMS_2207_00043_0p16": 0.034991,
+      "abs_lamHS_max_N1_PROJECTED_HLLHC_0p019": 0.011158,
+      "abs_lamHS_max_N1_PROJECTED_FCChh_0p00026": 0.001293
+    }
+  ],
+  "Z2_k1_nogo_vs_colliders": {
+    "Z2_k1_nogo_sin_min": 0.184593,
+    "Z2_k1_nogo_kappa_V_max": 0.982815,
+    "Z2_k1_nogo_sin2_min": 0.034074,
+    "ATLAS_current_95_onesided_sin_max": 0.30641,
+    "currently_still_window_open": true,
+    "PROJECTED_HLLHC_kZ_68_gt": 0.987,
+    "PROJECTED_HLLHC_excludes_Z2_k1_at_68pct": true,
+    "PROJECTED_LHeC_kZ_68_gt": 0.993,
+    "PROJECTED_FCChh_kZ_68_gt": 0.994
+  },
+  "note_on_Gamma_H_SM_GeV": 0.0041,
+  "note_on_profile_likelihood": "Approximate Gaussian/truncated profile-likelihood recast from published summary intervals; not a substitute for official ATLAS/CMS workspace combinations."
+}

@@ -1,0 +1,22 @@
+{
+  "problem": "PC-1988",
+  "problem_id": "PC-001988",
+  "file_count": 15,
+  "files": {
+    "README.md": "42f65310fae0fe8faf178b010369701f6b5fa914f2b47c091c79498887877170",
+    "analytic_theorems.py": "8cc647692c5fd7234e53b7e44daf31c2809503a875d242c1163ffd7d2943679c",
+    "audit_sources.py": "6cc0bba97cad3c21f8466ddf3f198f2e75e08bcd07b353d40de7d78b04c203ed",
+    "check_output.txt": "7a565b490ed2b64bc4703fe22488779aabefaab34fbe19ead0fe92ce87602d34",
+    "data/analytic_results.json": "090168ccc7377584739204e9b73ed849d272c18843ad45b5a08b960ceb69dc3d",
+    "data/recast_results.json": "555ca6ecc1436bbf6613290a565ceced6d66624e57e8ad61fbcf2375ac87a3e6",
+    "data/slurm_scan.json": "fb78bc723953b8c620d0a0eb071a964011d20f5617a4fa456dfa0e1d3a363f0d",
+    "data/source_audit.json": "d8dfee2ee9270e242c36dbad44bf64091c6be503f2a5f592b8dfed57a163df79",
+    "experimental_recast.py": "91c08fb486afb14ff1aac516cc9f85bc6928f526178bb7914b5404ba32a292a2",
+    "log.md": "a5be3fcc0f38986c2541ca7aa0efa382de0b02af72ab912812f35971c3e4fb54",
+    "proof.md": "b2e4845efb8acd4d28717d72def30d3e5a805a1cfb7e90d72ea10e37c06830a2",
+    "singlet_scanner.cpp": "9a0e4d9f0160d85bd99fa30243b611e5abf3647caff3e33770e0803a790df8a7",
+    "trace/events.jsonl": "bd2a582f128b56d7f4beac1fe2a008b4c09b551db2cfd8df81c9f5000c2f0dd4",
+    "verify.py": "bb96f2b026ada83fa660205e396c867997c3532ebe999d7d9a0db0574e79790b",
+    "verify.sh": "38b1a61e4dfbd82c7e73f6ae5dd4f135c0cf87935bd455122769263d8753e78f"
+  }
+}

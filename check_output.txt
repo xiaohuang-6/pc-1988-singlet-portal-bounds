@@ -1,0 +1,1 @@
+PC1988_VERIFY_OK manifest=15 nonZ2_1940=3542.082 Z2_k1_1940=134.620 Z2_smin_1940=0.184610 case2_kl=2.084034 case2_ratio=1.6586 grid_fp=0/38 rk4_err=8.24e-15 mc_viol=0/50000 atlas_s95_1s=0.30641 inv30_lhs=0.01078
